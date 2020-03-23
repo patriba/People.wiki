@@ -11,7 +11,7 @@ Sample Profile: https://www.ssw.com.au/people/sample
 
 # Instructions
 
-## [Creating a new profile](_docs/Create-New-Profile.md)
+## [Creating a new profile](Creating-a-new-profile)
 
 
 ## [Editing your profile](_docs/Edit-Profile.md)
